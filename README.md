@@ -1,12 +1,16 @@
 Hello and thanks for checking out my work!
 
-I have two projects in here.
+I have three projects in here.
 
 1. A completed bioinformatics project (details are in that specific README)
 
 [https://github.com/jalioto2/Gene-Expression-App]
 
-2. An incomplete application that can be uploaded on snowmobiles to make mapping out trails easier.
+2. A kanban board web application (details are in that specific README)
+
+[https://github.com/jalioto2/kanban-board]
+
+3. An incomplete application that can be uploaded on snowmobiles to make mapping out trails easier.
 
 [https://github.com/sophia-baltz/SledPath]
 
