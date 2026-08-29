@@ -1,6 +1,6 @@
 Hello and thanks for checking out my work!
 
-I have three projects in here.
+I have 4 complete projects in here and 1 incomplete project.
 
 1. A completed bioinformatics project (details are in that specific README)
 
