@@ -10,9 +10,15 @@ I have three projects in here.
 
 [https://github.com/jalioto2/kanban-board]
 
-3. An incomplete application that can be uploaded on snowmobiles to make mapping out trails easier.
+3. An AI I built that guesses the secondary structure (q8) of a protein based on the amino acid chain
+
+[https://github.com/jalioto2/ProteinMachineLearning]
+
+4. Worked with 2 other people to create an app that alerts people about free food on campus
+
+[https://github.com/SP26-UIUC-CS222/Team-26.090]
+
+5. An incomplete application that can be uploaded on snowmobiles to make mapping out trails easier, working on with one friend
 
 [https://github.com/sophia-baltz/SledPath]
-
-I am also currently (3/31/26 )in the process of working on a web app where students at UIUC can make posts of when free food is and users of the app can mark as going and food taken. However, there is not enough code worth to put in this repository currently.
 
